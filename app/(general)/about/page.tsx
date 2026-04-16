@@ -22,13 +22,12 @@ export default function aboutPage () {
   <section className="characters">
  
     <div className="card">
-      <img 
-        src="https://upload.wikimedia.org/wikipedia/en/7/7e/Rick_Grimes_TWD.jpg" 
+      <Image 
+        src="/what-rick.jpg" 
         alt="Rick Grimes"
         className="character-img"
         width={50}
         height={50}
-
       />
       <h2>Rick Grimes</h2>
       <p>
@@ -37,13 +36,12 @@ export default function aboutPage () {
     </div>
  
     <div className="card">
-      <img 
-        src="https://upload.wikimedia.org/wikipedia/en/3/3f/Daryl_Dixon_TWD.jpg" 
+      <Image 
+        src="/DarylSurvive.webp" 
         alt="Daryl Dixon"
         className="character-img"
         width={50}
         height={50}
-
       />
       <h2>Daryl Dixon</h2>
       <p>

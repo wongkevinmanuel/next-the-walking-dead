@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import { Sidebar } from "@/components/Sidebar/Sidebar";
+import { Topbar } from "@/components/Topbar.tsx/Topbar";
  
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
@@ -14,13 +16,20 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  /*<body className={inter.className}></body>*/
   return (
     <html
       lang="es">
-        
-      <body className={inter.className}>
-        
-        {children}
+      <body>
+        <div className="dashboard">
+          <Sidebar></Sidebar>
+          <div className="main">
+            <Topbar></Topbar>
+            <div className="content">
+              {children}
+            </div>
+          </div>
+        </div>
       </body>
     </html>
   );
